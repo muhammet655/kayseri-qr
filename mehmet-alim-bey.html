@@ -1,48 +1,193 @@
 <!doctype html>
-<html lang="tr"><head><meta charset="utf-8">
+<html lang="tr">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="claude:viewport-fit-sides" content="cover">
-<title>Mehmet Âlim Bey (Çınar)</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Inter:wght@400;500;600&display=swap">
+<title>Mehmet Âlim Bey (Çınar) - Vikipedi</title>
 <style>
-/* Düzen: koyu üst bant + isim, altında kart halinde bilgi blokları. Tek sütun, telefonda okunur. */
-
-:root{--bg:#EEF0F3;--surface:#FFFFFF;--fg:#1A2030;--muted:#5B6475;--line:#D5D9E0;--accent:#A3272B;--accent-ink:#FFFFFF;--ph:#8A93A3;--band:#1A2030;--band-fg:#EEF0F3}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#11151D;--surface:#1A202C;--fg:#E8EBF1;--muted:#98A2B5;--line:#2C3444;--accent:#E0575B;--accent-ink:#11151D;--ph:#6F7A8E;--band:#0A0D13;--band-fg:#E8EBF1;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#11151D;--surface:#1A202C;--fg:#E8EBF1;--muted:#98A2B5;--line:#2C3444;--accent:#E0575B;--accent-ink:#11151D;--ph:#6F7A8E;--band:#0A0D13;--band-fg:#E8EBF1;color-scheme:dark}
-
-:root{--serif:'Newsreader',Georgia,'Times New Roman',serif;--sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
-*{box-sizing:border-box}
-html,body{margin:0}
-body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--sans);-webkit-text-size-adjust:100%}
-.wrap{max-width:42rem;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.top{background:var(--band);color:var(--band-fg);padding-block:calc(env(safe-area-inset-top,0px) + 1.25rem) 2.25rem}
-.eyebrow{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;opacity:.75;margin:0 0 1.5rem}
-h1{font-family:var(--serif);font-weight:700;font-size:clamp(2.2rem,9vw,3.4rem);line-height:1.08;margin:0 0 .5rem;text-wrap:balance}
-.unvan{margin:0;font-size:1.05rem;opacity:.85}
-.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.25rem}
-.chip{font-size:.85rem;padding:.3rem .75rem;border:1px solid color-mix(in srgb,var(--band-fg) 35%,transparent);border-radius:999px}
-main{padding-block:1.5rem 2.5rem;display:grid;gap:1rem}
-section{background:var(--surface);border:1px solid var(--line);padding:1.25rem 1.25rem 1.1rem;min-width:0}
-section.key{border-left:4px solid var(--accent)}
-h2{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 .6rem;font-weight:600}
-section p{margin:0;max-width:65ch;overflow-wrap:anywhere}
-blockquote{margin:0;font-family:var(--serif);font-size:1.25rem;line-height:1.5}
-.ph{color:var(--ph);font-style:italic}
-footer{padding-block:0 calc(env(safe-area-inset-bottom,0px) + 2rem);color:var(--muted);font-size:.85rem}
-footer strong{color:var(--fg);font-weight:600}
-</style></head>
+:root {
+  --bg: #ffffff;
+  --page-bg: #f8f9fa;
+  --box-bg: #f8f9fa;
+  --text: #202122;
+  --muted: #54595d;
+  --border: #a2a9b1;
+  --line: #eaecf0;
+  --link: #0645ad;
+  --head-bg: #eaecf0;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #101418;
+    --page-bg: #101418;
+    --box-bg: #171c22;
+    --text: #eaecf0;
+    --muted: #a2a9b1;
+    --border: #404854;
+    --line: #2a303a;
+    --link: #6b9eff;
+    --head-bg: #222933;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--page-bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.65;
+}
+.wiki-shell {
+  max-width: 920px;
+  margin: 0 auto;
+  background: var(--bg);
+  min-height: 100vh;
+  padding: 20px 24px 40px;
+  border-left: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+}
+.wiki-top {
+  font-size: 12px;
+  color: var(--muted);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 8px;
+  margin-bottom: 16px;
+}
+h1 {
+  font-family: "Linux Libertine", Georgia, Times, serif;
+  font-size: 30px;
+  font-weight: normal;
+  margin: 0 0 6px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border);
+  line-height: 1.25;
+}
+.lead {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 0 0 18px;
+}
+.infobox {
+  width: 280px;
+  max-width: 100%;
+  float: right;
+  margin: 0 0 16px 20px;
+  background: var(--box-bg);
+  border: 1px solid var(--border);
+  font-size: 13px;
+}
+.infobox-title {
+  background: var(--head-bg);
+  font-weight: 700;
+  text-align: center;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border);
+}
+.infobox img {
+  display: block;
+  width: 100%;
+  max-height: 260px;
+  object-fit: cover;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg);
+}
+.infobox-caption {
+  padding: 6px 8px;
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+}
+.infobox table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.infobox th, .infobox td {
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+.infobox th {
+  width: 38%;
+  font-weight: 600;
+}
+.infobox tr:last-child th, .infobox tr:last-child td {
+  border-bottom: 0;
+}
+h2 {
+  font-family: "Linux Libertine", Georgia, Times, serif;
+  font-size: 21px;
+  font-weight: normal;
+  margin: 22px 0 10px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--border);
+}
+p.bio {
+  margin: 0 0 12px;
+}
+.clear {
+  clear: both;
+}
+footer {
+  margin-top: 32px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+  color: var(--muted);
+}
+@media (max-width: 640px) {
+  .wiki-shell {
+    padding: 14px 16px 32px;
+    border: 0;
+  }
+  .infobox {
+    float: none;
+    width: 100%;
+    margin: 0 0 16px;
+  }
+}
+</style>
+</head>
 <body>
-<header class="top"><div class="wrap">
-<p class="eyebrow">Kayseri · Millî Mücadele</p>
-<h1>Mehmet Âlim Bey (Çınar)</h1>
-<p class="unvan">I. Büyük Millet Meclisi Kayseri Mebusu</p>
-<div class="chips"><span class="chip">Doğum yeri: Bünyan, Kayseri</span></div>
-</div></header>
-<div class="wrap"><main>
-<section class="key"><h2>Hayatı ve Millî Mücadele&#x27;deki rolü</h2><p>Kayseri&#x27;nin Bünyan ilçesinde doğan ve medrese eğitiminin ardından müderrislik ile vaizlik yapan Mehmet Âlim Bey (Çınar), Sivas&#x27;taki Millî Mücadele yanlısı vaazları nedeniyle tutuklanıp beraat ettikten sonra memleketine dönmüş ve Kayseri&#x27;de Millî Mücadeleyi ilk organize destekleyen yapılardan İhtiyat Zabıtan Teavün Cemiyeti içinde yer almıştır. Son Osmanlı Mebusan Meclisi&#x27;ne ve 23 Nisan 1920&#x27;de açılan I. BMM&#x27;ye Kayseri mebusu olarak seçilen Çınar, Rıfat Börekçi&#x27;nin Millî Mücadele taraftarı fetvasını imzalamış ve Anadolu halkını aydınlatmak amacıyla kurulan Meclis İrşad Heyeti&#x27;nde görev alarak mücadelenin toplumsal zeminde benimsenmesine katkı sağlamıştır.</p></section>
-<section><h2>Kaynaklar</h2><p>Dokuyan, S. (2011). I. Büyük Millet Meclisi’nde Kayseri mebusları ve Milli Mücadele’deki etkinlikleri. Sosyal Bilimler Enstitüsü Dergisi, (30), 327-349.</p></section>
-</main>
-<footer><strong>Toprakta Yatanlar, Dijitalde Yaşayanlar</strong><br>Kayseri'nin saklı kalmış Millî Mücadele tarihi ve dijital köprüsü</footer>
-</div>
-</body></html>
+  <div class="wiki-shell">
+    <div class="wiki-top">Kayseri Tarih Maddesi · Ansiklopedik Görünüm</div>
+    <h1>MEHMET ÂLİM BEY (ÇINAR)</h1>
+    <p class="lead">Kayseri · Millî Mücadele Dönemi</p>
+
+    <aside class="infobox">
+      <div class="infobox-title">MEHMET ÂLİM BEY (ÇINAR)</div>
+      <img src="mehmet-alim-bey.jpg" alt="Mehmet Âlim Bey (Çınar)">
+      <div class="infobox-caption">Mehmet Âlim Bey (Çınar)</div>
+      <table>
+        <tr>
+          <th>Doğum yeri</th>
+          <td>Bünyan, Kayseri</td>
+        </tr>
+        <tr>
+          <th>Görev</th>
+          <td>I. BMM Kayseri Mebusu, Meclis İrşad Heyeti Üyesi</td>
+        </tr>
+        <tr>
+          <th>Dönem</th>
+          <td>Millî Mücadele</td>
+        </tr>
+      </table>
+    </aside>
+
+    <h2>Hayatı ve Millî Mücadele'deki rolü</h2>
+    <p class="bio">
+      Kayseri'nin Bünyan ilçesinde doğan ve medrese eğitiminin ardından müderrislik ile vaizlik yapan Mehmet Âlim Bey (Çınar), Sivas'taki Millî Mücadele yanlısı vaazları nedeniyle tutuklanıp beraat ettikten sonra memleketine dönmüş ve Kayseri'de Millî Mücadeleyi ilk organize destekleyen yapılardan İhtiyat Zabıtan Teavün Cemiyeti içinde yer almıştır.
+    </p>
+    <p class="bio">
+      Son Osmanlı Mebusan Meclisi'ne ve 23 Nisan 1920'de açılan I. BMM'ye Kayseri mebusu olarak seçilen Çınar, Rıfat Börekçi'nin Millî Mücadele taraftarı fetvasını imzalamış ve Anadolu halkını aydınlatmak amacıyla kurulan Meclis İrşad Heyeti'nde görev alarak mücadelenin toplumsal zeminde benimsenmesine katkı sağlamıştır.
+    </p>
+
+    <div class="clear"></div>
+    <footer>
+      Toprakta Yatanlar, Dijitalde Yaşayanlar
+    </footer>
+  </div>
+</body>
+</html>
