@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Kayseri Lisesi - Vikipedi</title>
+<title>Kamberli Osman Efendi — Kayseri Millî Mücadele Hafızası</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
 <style>
 :root {
   --bg: #ffffff;
@@ -34,7 +37,7 @@ body {
   margin: 0;
   background: var(--page-bg);
   color: var(--text);
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   font-size: 15px;
   line-height: 1.65;
 }
@@ -55,9 +58,9 @@ body {
   margin-bottom: 16px;
 }
 h1 {
-  font-family: "Linux Libertine", Georgia, Times, serif;
+  font-family: "Newsreader", Georgia, serif;
   font-size: 32px;
-  font-weight: normal;
+  font-weight: 600;
   margin: 0 0 6px;
   padding-bottom: 6px;
   border-bottom: 1px solid var(--border);
@@ -68,25 +71,6 @@ h1 {
   color: var(--muted);
   margin: 0 0 16px;
 }
-.hero-photo {
-  margin: 0 0 20px;
-  background: var(--box-bg);
-  border: 1px solid var(--border);
-}
-.hero-photo img {
-  display: block;
-  width: 100%;
-  height: 360px;
-  object-fit: cover;
-  object-position: center;
-  background: var(--bg);
-}
-.hero-caption {
-  padding: 8px 12px;
-  font-size: 12px;
-  color: var(--muted);
-  border-top: 1px solid var(--border);
-}
 .infobox {
   width: 280px;
   max-width: 100%;
@@ -95,6 +79,15 @@ h1 {
   background: var(--box-bg);
   border: 1px solid var(--border);
   font-size: 13px;
+}
+.infobox-photo {
+  width: 100%;
+  height: 220px;
+  display: block;
+  border-bottom: 1px solid var(--border);
+  object-fit: cover;
+  object-position: center top;
+  background: var(--bg);
 }
 .infobox-title {
   background: var(--head-bg);
@@ -121,9 +114,9 @@ h1 {
   border-bottom: 0;
 }
 h2 {
-  font-family: "Linux Libertine", Georgia, Times, serif;
-  font-size: 21px;
-  font-weight: normal;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 22px;
+  font-weight: 600;
   margin: 22px 0 10px;
   padding-bottom: 4px;
   border-bottom: 1px solid var(--border);
@@ -146,13 +139,13 @@ footer {
     padding: 14px 16px 32px;
     border: 0;
   }
-  .hero-photo img {
-    height: 230px;
-  }
   .infobox {
     float: none;
     width: 100%;
     margin: 0 0 16px;
+  }
+  .infobox-photo {
+    height: 240px;
   }
 }
 </style>
@@ -160,50 +153,39 @@ footer {
 <body>
   <div class="wiki-shell">
     <div class="wiki-top">Kayseri Tarih Maddesi · Ansiklopedik Görünüm</div>
-    <h1>KAYSERİ LİSESİ</h1>
-    <p class="lead">Kayseri · Millî Mücadele Hafızası ve Eğitim Tarihi</p>
-
-    <figure class="hero-photo">
-      <img src="kayseri-lisesi.jpg" alt="Kayseri Lisesi">
-      <figcaption class="hero-caption">Kayseri Lisesi · Kurumsal ve Millî Mücadele hafızası</figcaption>
-    </figure>
+    <h1>KAMBERLİ OSMAN EFENDİ</h1>
+    <p class="lead">Kayseri · Millî Mücadele Hafızası</p>
 
     <aside class="infobox">
-      <div class="infobox-title">KAYSERİ LİSESİ</div>
+      <div class="infobox-title">KAMBERLİ OSMAN EFENDİ</div>
+      <img
+        src="kamberli-osman-efendi.jpg"
+        alt="Kamberli Osman Efendi"
+        class="infobox-photo"
+        onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='kamberli-osman-efendi.png';}else{this.style.display='none';}"
+      >
       <table>
         <tr>
-          <th>Açılış</th>
-          <td>1893 (Derece-i Ula Mekteb-i Mülkiye İdadisi)</td>
-        </tr>
-        <tr>
-          <th>Bina Temeli</th>
-          <td>1903</td>
-        </tr>
-        <tr>
-          <th>Sultanî</th>
-          <td>1915 (1916'da 2. kat; 1921'de Ankara Sultanîsi ile birleştirme)</td>
+          <th>Bölge</th>
+          <td>Kayseri</td>
         </tr>
         <tr>
           <th>Dönem</th>
           <td>Millî Mücadele</td>
         </tr>
+        <tr>
+          <th>Rol</th>
+          <td>Yerel direniş ve Millî Mücadele desteği</td>
+        </tr>
       </table>
     </aside>
 
-    <h2>Tarihçesi</h2>
+    <h2>Hayatı ve Millî Mücadele'deki yeri</h2>
     <p class="bio">
-      Kayseri Lisesi, 1893 yılında "Derece-i Ula Mekteb-i Mülkiye İdadisi" adıyla üç yıl rüştiye ve iki yıl idadi olmak üzere beş yıllık bir eğitim kurumu olarak açılmıştır. Mevcut okul binasının temeli 1903 yılında atılmış, kurum 1915'te "Sultanî"ye dönüştürülmüş ve 1916 yılında binanın ikinci katı tamamlanmıştır.
+      Kamberli Osman Efendi, Kayseri yöresinde Millî Mücadele yıllarında halkın bilinçlendirilmesi, birlik ve beraberliğin korunması ile millî direniş hareketine verilen desteğin güçlendirilmesi yönünde faaliyet gösteren şahsiyetler arasında yer alır.
     </p>
     <p class="bio">
-      Okul, 1921 yılında Ankara Sultanîsi ile birleştirilerek on iki yıllık tam teşkilatlı yatılı bir sultanî haline getirilmiştir.
-    </p>
-
-    <h2>Millî Mücadele'deki yeri</h2>
-    <p class="bio">
-      Millî Mücadele yıllarında TBMM'nin Kayseri'ye taşınması ihtimaline yönelik olarak meclis çalışmaları için Kayseri Lisesi binasında hazırlıklar yürütülmüştür. Sakarya Savaşı'nın kazanılmasıyla bu taşınma kararından vazgeçilmiştir.
-    </p>
-    <p class="bio">
-      Aynı dönemde son sınıf öğrencilerinin Sakarya Meydan Muharebesi'nde şehit düşmeleri nedeniyle okul 1921 yılında mezun verememiş; bu fedakârlığıyla Kayseri'nin Millî Mücadele hafızasında simgesel bir yer edinmiştir.
+      Yerel düzeyde yürütülen teşkilatlanma ve dayanışma çalışmaları, Kayseri'nin Millî Mücadele sürecindeki toplumsal hafızasının önemli parçalarından biri olarak değerlendirilir.
     </p>
 
     <div class="clear"></div>
